@@ -21,7 +21,7 @@ Given database schema has three tables, namely:
 1. Open CSV file using Pandas
 
 
-1. Created a line chart comparing  my city Philadelphia temperatures with the global temperatures.
+1. Created a line chart(Python's Seaborn Visualization Library) comparing  my city Philadelphia temperatures with the global temperatures.
 ![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_1_Explore-Weather-Trends/blob/master/images//project-01-Explore-Weather-Trends-Global-Vs-Philadelphia.PNG)
 
 1. Following observation made about the similarities and differences between the world averages and your city’s averages, as well as overall trends
