@@ -36,7 +36,7 @@ Following CSV files were used to complete the project
 
 
 ## Author
-* **Rajendra B Pal** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth)
+* **Rajendra B Pal** - [Udacity DAND 2018 TermOne Project 1: Explore Weather Trends](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_1_Explore-Weather-Trends)
 
 
 ## Acknowledgments
