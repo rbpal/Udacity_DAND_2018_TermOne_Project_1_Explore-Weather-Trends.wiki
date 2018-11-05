@@ -1,22 +1,20 @@
 # Udacity Data Analyst Nanodegree Program - Term One
-## Project One Title : Explore Weather Trends
-In this project, I analyzed local and global temperature data and compared the temperature trends where I live to overall global temperature trends.
+## Project Two Title : Explore US Bikeshare Data
+In this project, I wrote Python code to import US bike share data and answer questions about data by computing descriptive statistics. Python script takes in raw input to create an interactive experience in the terminal to present these statistics.
 
-## Database schema
-Given database schema has three tables, namely:
-- city_list - List of cities and countries in the database. Look through them in order to find the city nearest to you.
-- city_data - Average temperatures for each city by year (ºC).
-- global_data - Average global temperatures by year (ºC).
+## CSV Dataset Files
+CSV dataset files were provided by Motivate, a bike share system provider for many major cities in the United States. We compared the system usage between three large cities: Chicago, New York City, and Washington, DC. CSV files used in project are as under
+- chicago.csv  
+- new_york_city.csv 
+- washington.csv 
 
-## Project completion Steps
-1. Written SQL query to extract city-level data and exported to CSV file.
-![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_1_Explore-Weather-Trends/blob/master/images/project-01-Explore-Weather-Trends-world-data-extraction.PNG)
+## Python Script usage
 
-1. Written SQL query to extract my city Philadelphia data and exported to CSV file.
-![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_1_Explore-Weather-Trends/blob/master/images/project-01-Explore-Weather-Trends-city-data-extraction.PNG)
-
-1. Written SQL query to extract the global data and exported to CSV file.
-![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_1_Explore-Weather-Trends/blob/master/images/project-01-Explore-Weather-Trends-global-data-extraction.PNG)
+![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_2_Explore_US_Bikeshare_Data/blob/master/images/figure-01-exploreBikeshare.PNG)
+![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_2_Explore_US_Bikeshare_Data/blob/master/images/figure-02-exploreBikeshare.PNG)
+![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_2_Explore_US_Bikeshare_Data/blob/master/images/figure-03-exploreBikeshare.PNG)
+![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_2_Explore_US_Bikeshare_Data/blob/master/images/figure-04-exploreBikeshare.PNG)
+![](https://github.com/rbpal/Udacity_DAND_2018_TermOne_Project_2_Explore_US_Bikeshare_Data/blob/master/images/figure-05-exploreBikeshare.PNG)
 
 1. Open CSV file using Python's Pandas Library
 
